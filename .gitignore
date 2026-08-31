@@ -1,6 +1,9 @@
 __pycache__/
 *.pyc
+dataset/
+src/ablation/
+
+# Embedding tables (~41 MB) and the judge answer keys.
+# Fetch them from HuggingFace instead — see README.
 *.npy
-data/
-docs/
-src/
+data/private/
